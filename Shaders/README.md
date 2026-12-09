@@ -1,6 +1,6 @@
 This is a public resource of shaders for custom map creators, these were sourced from the [**Atlyss: Mod Devs**](https://discord.gg/PCryMfmJGw) Discord server.\
 `.SHADERGRAPH` files (SG) require ShaderGraph to be installed through the Package Manager before being usable.\
-Deprecated Shaders that were replaced can be found in the [LEGACY](/LEGACY) folder.
+Deprecated Shaders that were replaced can be found in the [LEGACY](LEGACY) folder.
 
 Official shaders provided by Kiseff.
 ```
