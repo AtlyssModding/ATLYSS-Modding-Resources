@@ -20,7 +20,7 @@ Recreated/restored shaders as well as custom shaders that were used for Fray Fie
 - ColorAdjust
 - quakeliquid
 - quakeliquid_RESTORED (Legacy)
-- panuv
+- AtlyssPanUv
 - projector light
 - projector multiply
 - projector tattoo
